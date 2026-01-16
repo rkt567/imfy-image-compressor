@@ -1,5 +1,5 @@
 === Imfy Image Compressor ===
-Contributors: ranjan
+Contributors: rkt567
 Tags: image, compression, webp, resize, seo, google discover
 Requires at least: 5.8
 Tested up to: 6.7
@@ -12,16 +12,17 @@ Automatically resize, compress, and convert images to WebP. SEO-friendly with re
 
 == Description ==
 
-**Imfy Image Compressor** is a lightweight, powerful tool inspired by premium plugins but designed for performance and simplicity.
+**Imfy Image Compressor** is a lightweight, powerful tool inspired by premium plugins but designed for performance and simplicity. It helps you optimize your images for Google Discover and improve Core Web Vitals.
 
-Key Features:
-*   **Smart Resizing**: Automatically limits image width to 1400px (Settings available).
-*   **Compression**: Redues file size without visible quality loss.
-*   **WebP Generation**: Creates next-gen WebP formats.
+### Key Features
+*   **Smart Resizing**: Automatically limits image width to 1400px (Google Discover Recommended).
+*   **Compression**: Redues file size significantly without visible quality loss.
+*   **WebP Generation**: Creates next-gen WebP formats alongside original images.
 *   **Frontend Serving**: Automatically replaces `<img>` with seo-friendly `<picture>` tags.
-*   **SEO Automation**: Renames files to `post-title.jpg` and sets Alt Text automatically.
-*   **Mobile Optimized**: Serves responsive WebP images for mobile core web vitals.
-*   **AMP Safe**: Automatically detects and respects AMP pages.
+*   **Mobile Optimized**: Serves responsive WebP images (srcset) ensuring fast loading on mobile devices.
+*   **SEO Automation**: Automatically renames uploaded files to `post-title.jpg` and sets Alt Text to the post title.
+*   **AMP Compatible**: Successfully serves WebP images on AMP pages using direct replacement logic.
+*   **LiteSpeed Safe**: Includes compatibility mode for users with LiteSpeed Cache.
 
 == Installation ==
 
