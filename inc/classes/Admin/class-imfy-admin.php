@@ -74,6 +74,12 @@ class Imfy_Admin {
 			'default' => true,
 			'sanitize_callback' => 'rest_sanitize_boolean',
 		] );
+
+		register_setting( $group, 'imfy_amp_webp', [
+			'type' => 'boolean',
+			'default' => true,
+			'sanitize_callback' => 'rest_sanitize_boolean',
+		] );
 	}
 
 	/**

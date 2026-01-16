@@ -66,6 +66,19 @@
 					</p>
 				</td>
 			</tr>
+			<tr valign="top">
+				<th scope="row">AMP Serving</th>
+				<td>
+					<label>
+						<input type="checkbox" name="imfy_amp_webp" value="1" <?php checked( 1, get_option( 'imfy_amp_webp', true ) ); ?> />
+						Replace Images on AMP
+					</label>
+					<p class="description">
+						Directly replaces <code>src</code> with <code>.webp</code> on AMP pages.
+						<br><em>Uncheck if you see any validation errors in Search Console.</em>
+					</p>
+				</td>
+			</tr>
 		</table>
 		
 		<hr>

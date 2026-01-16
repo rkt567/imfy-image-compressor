@@ -28,6 +28,10 @@ class Imfy_Display {
 	public function replace_images( $content ) {
 		// AMP Compatibility: Check endpoint.
 		if ( function_exists( 'is_amp_endpoint' ) && is_amp_endpoint() ) {
+			// Check if AMP replacement is enabled in settings
+			if ( ! get_option( 'imfy_amp_webp', true ) ) {
+				return $content;
+			}
 			// Start direct replacement for AMP
 			return preg_replace_callback( '/<img[^>]+>/i', [ $this, 'replace_callback_amp' ], $content );
 		}
