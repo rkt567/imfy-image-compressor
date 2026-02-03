@@ -3,7 +3,7 @@
  * Plugin Name: Imfy Image Compressor
  * Plugin URI:  https://github.com/ranjan/imfy-image-compressor
  * Description: Automatically resize, compress, and convert images to WebP. Includes SEO renaming and responsive WebP display.
- * Version:     3.3.0
+ * Version:     3.3.1
  * Author:      Ranjan
  * Author URI:  https://profiles.wordpress.org/ranjan
  * License:     GPL-2.0+
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Constants.
-define( 'IMFY_VERSION', '3.2.0' );
+define( 'IMFY_VERSION', '3.3.1' );
 define( 'IMFY_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'IMFY_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 

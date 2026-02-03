@@ -12,6 +12,18 @@ class Imfy_Display {
 			return;
 		}
 
+		// Jetpack Compatibility: Bail if Jetpack Photon (CDN) is active.
+		// Jetpack handles WebP and resizing, so our frontend replacement is redundant.
+		if ( class_exists( 'Jetpack' ) && Jetpack::is_module_active( 'photon' ) ) {
+			return;
+		}
+
+		// Jetpack Compatibility: Bail if Jetpack Photon (CDN) is active.
+		// Jetpack handles WebP and resizing, so our frontend replacement is redundant.
+		if ( class_exists( 'Jetpack' ) && Jetpack::is_module_active( 'photon' ) ) {
+			return;
+		}
+
 		// Hook into content to replace images
 		add_filter( 'the_content', [ $this, 'replace_images' ], 99 );
 		add_filter( 'post_thumbnail_html', [ $this, 'replace_images' ], 99 );

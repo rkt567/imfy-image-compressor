@@ -4,7 +4,7 @@ Tags: image, compression, webp, resize, seo, google discover
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 3.3.0
+Stable tag: 3.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,6 +39,10 @@ No, it optimizes them in place. The WebP version is created alongside.
 Yes! Just uncheck "Serve WebP" if you prefer LiteSpeed to handle the display logic.
 
 == Changelog ==
+
+= 3.3.1 =
+*   Added auto-detection for Jetpack CDN (Photon).
+*   Frontend replacement is disabled if Jetpack CDN is active to avoid conflicts.
 
 = 3.3.0 =
 *   Added AMP WebP Support (Direct Replacement).
